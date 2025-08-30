@@ -11,7 +11,7 @@ const SocialLogo2 = () => {
    return (
       <div className="flex items-center gap-x-1.5 md:gap-x-[10px]">
          <Link
-            href="#"
+            href="https://www.facebook.com/profile.php?id=100063708845231"
             target="_blank"
             className="group flex h-[33px] w-[33px] items-center justify-center rounded-lg bg-[#4A4D53] transition-all duration-200 hover:bg-primary md:h-[42px] md:w-[42px]"
          >
@@ -43,3 +43,4 @@ const SocialLogo2 = () => {
 };
 
 export { SocialLogo2 };
+

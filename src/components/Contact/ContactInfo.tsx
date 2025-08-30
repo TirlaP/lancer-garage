@@ -27,7 +27,7 @@ const ContactInfo = () => {
             <ContactInfoCard
                Icon={TelephoneIcon}
                title="phone"
-               contact={["+1 801-941-1604"]}
+               contact={["+1 801-268-8863"]}
                isCentered
             />
          </div>

@@ -38,7 +38,7 @@ const Footer = () => {
                               Email us
                            </h5>
                            <p className="text-lg font-normal leading-7 text-default-foreground">
-                              contact@libertyautoslc.com
+                              service@thelancergarage.com
                            </p>
                         </div>
                      </li>
@@ -52,7 +52,7 @@ const Footer = () => {
                               phone no
                            </h5>
                            <p className="text-lg font-normal leading-7 text-default-foreground">
-                              +1 801-941-1604
+                              +1 801-268-8863
                            </p>
                         </div>
                      </li>
@@ -117,8 +117,8 @@ const Footer = () => {
             </div>
 
             <p className="hidden text-center font-body text-base font-medium leading-5 text-default-foreground lg:block">
-               Copyright &copy; 2024{" "}
-               <span className="font-bold text-tertiary">Liberty Auto SLC</span>. All
+               Copyright &copy; 2025{" "}
+               <span className="font-bold text-tertiary">Lancer Garage</span>. All
                Rights Reserved
             </p>
 

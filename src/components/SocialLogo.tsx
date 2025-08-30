@@ -19,7 +19,7 @@ const SocialLogo = ({ isRotate }: LinkProps) => {
          className={cn("flex items-center gap-x-2", { "-rotate-90": isRotate })}
       >
          <Link
-            href="#"
+            href="https://www.facebook.com/profile.php?id=100063708845231"
             target="_blank"
             className="group"
          >
@@ -74,3 +74,4 @@ const SocialLogo = ({ isRotate }: LinkProps) => {
 };
 
 export { SocialLogo };
+

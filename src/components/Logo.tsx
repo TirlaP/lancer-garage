@@ -4,18 +4,18 @@ import { forwardRef, type LegacyRef } from "react";
 
 const Logo = forwardRef((props, ref: LegacyRef<HTMLDivElement> | undefined) => (
    <div
-      className="h-[31.5px] w-[137.5px] md:h-[42px] md:w-[183px]"
+      className="h-[40px] w-[175px] md:h-[55px] md:w-[240px]"
       {...props}
       ref={ref}
    >
       <Link href="/" className="h-full w-full">
          <Image
             src="/images/logo-main.png"
-            alt="Liberty Auto SLC"
-            width={183}
-            height={42}
+            alt="The Lancer Garage"
+            width={240}
+            height={55}
             loading="lazy"
-            className="ld:w-[170px] h-auto w-[150px] md:w-[160px] xl:w-[180px]"
+            className="ld:w-[220px] h-auto w-[195px] md:w-[210px] xl:w-[235px]"
             quality={100}
          />
       </Link>
